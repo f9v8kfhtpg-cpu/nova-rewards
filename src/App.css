@@ -1,0 +1,310 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d19;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 25%, #172440 0%, #080d19 65%);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  border-bottom: 1px solid #c5a45b30;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.brand span {
+  color: #d9b76b;
+}
+
+.brand-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-right: 8px;
+  border: 1px solid #d9b76b;
+  color: #d9b76b;
+  border-radius: 9px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links button,
+.menu,
+.back {
+  background: none;
+  border: none;
+  color: #ddd;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.nav-links button:hover {
+  color: #e6c77f;
+}
+
+.nav-links .login {
+  border: 1px solid #d9b76b;
+  padding: 11px 22px;
+  border-radius: 5px;
+  color: #e6c77f;
+}
+
+.menu {
+  display: none;
+  font-size: 25px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px 90px;
+}
+
+.eyebrow {
+  color: #d9b76b;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-size: clamp(43px, 8vw, 82px);
+  line-height: 1.12;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #d9b76b;
+}
+
+.hero > p {
+  color: #aab3c5;
+  max-width: 550px;
+  line-height: 1.8;
+  margin: 22px auto;
+}
+
+.prize {
+  margin: 42px auto;
+  padding: 27px;
+  max-width: 390px;
+  border: 1px solid #c5a45b75;
+  border-radius: 12px;
+  background: #111b2c;
+  box-shadow: 0 0 40px #d9b76b12;
+}
+
+.prize small {
+  color: #aab3c5;
+  letter-spacing: 3px;
+  font-size: 10px;
+}
+
+.prize h2 {
+  color: #e8c77a;
+  font-size: 56px;
+  margin: 12px 0;
+}
+
+.prize span {
+  color: #aab3c5;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.gold-button {
+  display: inline-block;
+  background: linear-gradient(120deg, #c39b4d, #f1d58e);
+  border: none;
+  border-radius: 5px;
+  padding: 16px 30px;
+  color: #101522;
+  font-weight: 900;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.gold-button:hover {
+  opacity: 0.88;
+}
+
+.fine {
+  font-size: 11px;
+}
+
+.features {
+  padding: 65px 8%;
+  background: #0c1423;
+  text-align: center;
+}
+
+.features h2 {
+  color: #e6c77f;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature-grid article {
+  padding: 30px 20px;
+  background: #111d30;
+  border: 1px solid #c5a45b30;
+  border-radius: 9px;
+}
+
+.feature-grid article > span {
+  color: #e6c77f;
+  font-size: 30px;
+}
+
+.feature-grid h3 {
+  margin: 17px 0 12px;
+}
+
+.feature-grid p {
+  color: #aab3c5;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.form-section {
+  max-width: 500px;
+  margin: 70px auto;
+  padding: 35px 25px;
+  text-align: center;
+}
+
+.form-section h2 {
+  color: #e6c77f;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.form-section > p {
+  color: #aab3c5;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 16px;
+  background: #111d30;
+  border: 1px solid #c5a45b50;
+  border-radius: 5px;
+  color: white;
+  font-size: 15px;
+}
+
+.form-section input::placeholder {
+  color: #8792a6;
+}
+
+.fee {
+  color: #e6c77f !important;
+  text-align: left;
+  margin: 5px 0 !important;
+}
+
+.notice {
+  background: #17243a;
+  border-left: 3px solid #d9b76b;
+  padding: 14px;
+  color: #c4ccda !important;
+  font-size: 12px;
+  text-align: left;
+}
+
+.back {
+  margin-top: 25px;
+  color: #e6c77f;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #060a12;
+  border-top: 1px solid #c5a45b30;
+}
+
+footer p {
+  color: #aab3c5;
+  margin: 15px 0;
+}
+
+footer small {
+  color: #737f91;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: #101a2b;
+    padding: 25px;
+    flex-direction: column;
+    z-index: 10;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hero {
+    padding: 75px 18px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prize h2 {
+    font-size: 46px;
+  }
+}
